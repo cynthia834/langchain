@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scholarship Assistant — Demo</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Scholarship Assistant</h1>
+    <form id="qform">
+      <label for="question">Ask a question about scholarships</label>
+      <textarea id="question" rows="4" placeholder="E.g., 'Any scholarships for Masters in Computer Science for Kenyan students?'"></textarea>
+      <div class="row">
+        <button id="ask" type="submit">Ask</button>
+        <button id="clear" type="button">Clear</button>
+      </div>
+    </form>
+
+    <section id="result" class="card hidden">
+      <h2>Answer</h2>
+      <div id="answer"></div>
+      <div id="meta" class="meta"></div>
+      <h3>Sources</h3>
+      <ul id="sources"></ul>
+      <h3>Excerpts</h3>
+      <div id="excerpts"></div>
+    </section>
+
+    <div id="status" class="status">Ready</div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
